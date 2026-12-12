@@ -1,5 +1,5 @@
 # SAP CICD managed workflow files — do not edit manually
-# Updated: 2026-12-11T15:58:33Z
+# Updated: 2026-12-12T15:14:26Z
 btp-delete-from-btp-and-git.yml
 btp-deploy-delete.yml
 btp-download-to-git.yml
